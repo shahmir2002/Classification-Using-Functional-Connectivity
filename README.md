@@ -45,7 +45,7 @@ python main.py --help
 
 | Argument | Default | Description |
 |---|---|---|
-| `--atlas` | `aal` | Brain atlas (`aal`, `harvard_oxford`) |
+| `--atlas` | `aal` | Brain atlas (`aal`, `dosenbach`, `cc200`, `cc400`, `ez`, `harvard_oxford`, `tt`) |
 | `--classifier` | `all` | Classifier name or `all` |
 | `--data-dir` | `./data/raw` | ABIDE download/cache directory |
 | `--output-dir` | `./results/` | Where to save results & plots |
@@ -86,7 +86,17 @@ AI/
 ### Data
 - **ABIDE Preprocessed** (Autism Brain Imaging Data Exchange)
 - Preprocessed with the **CPAC pipeline**, band-pass filtered, no global signal regression
-- Atlases: **AAL** (116 ROIs), **Harvard-Oxford** (110 ROIs)
+- **7 Brain Atlases:**
+
+| Atlas | ROIs | Type |
+|---|---|---|
+| **AAL** | 116 | Anatomical |
+| **Dosenbach** | 160 | Functional |
+| **CC200** | 200 | Functional clusters |
+| **CC400** | 392 | Functional clusters |
+| **EZ** (Eickhoff–Zilles) | 116 | Anatomical |
+| **Harvard-Oxford** | 110 | Anatomical |
+| **TT** (Talairach–Tournoux) | 97 | Anatomical |
 
 ### Feature Extraction
 - Pearson correlation between all ROI pairs → functional connectivity matrix
